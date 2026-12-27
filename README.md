@@ -11,11 +11,11 @@ Uma equipe de vídeo dentro do seu assistente. Você conta a ideia, e os especia
 **Claude Code**
 
 ```
-/plugin marketplace add FaiscaStudios/skills
+/plugin marketplace add FaiscaStudios/faisca-studios-skills
 /plugin install faisca-studios@faisca-studios
 ```
 
-**App do Claude:** em Plugins, adicione o marketplace `FaiscaStudios/skills` e instale o Faísca Studios.
+**App do Claude:** em Plugins, adicione o marketplace `FaiscaStudios/faisca-studios-skills` e instale o Faísca Studios.
 
 **Outros assistentes:** copie a pasta da skill que quiser e conecte o Faísca Studios em `https://faiscastudios.com.br/mcp`.
 
