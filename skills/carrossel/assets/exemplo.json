@@ -1,0 +1,10 @@
+{
+  "formato": "4:5",
+  "cores": {"fundo": "#0B1020", "texto": "#FFF4E6", "destaque": "#D1FE17"},
+  "assinatura": "@suamarca",
+  "artes": [
+    {"titulo": "Seu café esfria rápido?", "texto": "Três cuidados simples mudam isso.", "posicao": "centro"},
+    {"selo": "1", "titulo": "Aqueça a xícara", "texto": "Água quente por um minuto antes de servir.", "posicao": "baixo"},
+    {"titulo": "Salve para amanhã cedo", "texto": "E conte qual você já faz.", "posicao": "centro"}
+  ]
+}

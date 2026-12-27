@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "faisca-studios": {
+      "type": "http",
+      "url": "https://faiscastudios.com.br/mcp"
+    }
+  }
+}

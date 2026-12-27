@@ -1,0 +1,10 @@
+{
+  "name": "faisca-studios",
+  "version": "1.0.0",
+  "description": "Equipe de vídeo do Faísca Studios dentro do seu assistente: dez especialistas, 50 formatos e receitas prontas de vídeo e imagem.",
+  "author": {
+    "name": "Faísca Studios"
+  },
+  "homepage": "https://faiscastudios.com.br",
+  "repository": "https://github.com/FaiscaStudios/skills"
+}

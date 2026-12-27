@@ -1,0 +1,16 @@
+{
+  "name": "faisca-studios",
+  "owner": {
+    "name": "Faísca Studios"
+  },
+  "metadata": {
+    "description": "Equipe de vídeo do Faísca Studios dentro do seu assistente: dez especialistas, 50 formatos e receitas prontas de vídeo e imagem."
+  },
+  "plugins": [
+    {
+      "name": "faisca-studios",
+      "source": "./",
+      "description": "Equipe de vídeo do Faísca Studios dentro do seu assistente: dez especialistas, 50 formatos e receitas prontas de vídeo e imagem."
+    }
+  ]
+}
