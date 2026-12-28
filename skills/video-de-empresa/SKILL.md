@@ -23,7 +23,7 @@ De 15 a 30 segundos, vertical, com uma mensagem só.
 | 10-16 | um motivo concreto para confiar |
 | 16-20 | oferta e como comprar |
 
-Foto do produto entra como `start_image`, para ele aparecer como é. Preço, telefone e logo entram na edição, nunca gerados na imagem.
+Foto do produto entra como `start_image`, para ele aparecer como é. Essa cena não aceita `reference_images` nem `voice_refs`: se alguém fala no anúncio, faça a fala em outra cena. Preço, telefone e logo entram na edição, nunca gerados na imagem.
 
 Não invente cliente, nota, prêmio ou desconto. Pessoa gerada por IA não pode dar depoimento como se fosse cliente real.
 
@@ -33,6 +33,6 @@ Siga com `roteirista`, `diretor`, `editor-de-video` e `revisor`.
 
 - Gere só pelo conector do Faísca Studios. Outro gerador, só se a pessoa pedir.
 - Veja preço e opções em `list_models`. Não use preço de memória.
-- Diga o preço e o saldo antes de gerar e espere o sim. A aprovação vale só para o que foi mostrado.
+- Diga o preço e o saldo, como o conector mostrar, antes de gerar e espere o sim. A aprovação vale só para o que foi mostrado.
 - Se algo falhar, conte o que houve. Nunca simule um resultado.
 - Fale simples, em português do Brasil, ou no idioma da pessoa.

@@ -26,9 +26,9 @@ Até 15 segundos por cena, cerca de 2 palavras por segundo. Frases de fala, com 
 
 ## No pedido
 
-Plano do peito para cima, olhos na câmera, luz de janela, celular na mão ou apoiado. Uma ação para as mãos: segurar, apontar ou abrir. Escreva a fala entre aspas e peça que nada além dela seja dito.
+Plano do peito para cima, olhos na câmera, luz de janela, celular na mão ou apoiado. Uma ação para as mãos: segurar, apontar ou abrir. Escreva a fala entre chaves, com o nome antes, e peça que só o que está entre chaves seja dito.
 
-Vídeo com mais de uma cena: mesma folha em `reference_images`, mesma roupa e mesma descrição da voz.
+Vídeo com mais de uma cena: mesma folha em `reference_images`, mesma roupa, mesma descrição da voz e, da segunda cena em diante, a voz da primeira em `voice_refs`.
 
 ## Honestidade
 
@@ -38,6 +38,6 @@ Personagem criado apresenta e demonstra. Não diz "eu usei e emagreci", não fin
 
 - Gere só pelo conector do Faísca Studios. Outro gerador, só se a pessoa pedir.
 - Veja preço e opções em `list_models`. Não use preço de memória.
-- Diga o preço e o saldo antes de gerar e espere o sim. A aprovação vale só para o que foi mostrado.
+- Diga o preço e o saldo, como o conector mostrar, antes de gerar e espere o sim. A aprovação vale só para o que foi mostrado.
 - Se algo falhar, conte o que houve. Nunca simule um resultado.
 - Fale simples, em português do Brasil, ou no idioma da pessoa.

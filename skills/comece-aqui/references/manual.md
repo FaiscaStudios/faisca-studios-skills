@@ -32,8 +32,8 @@ Referência não vai junto com inicial e final.
 
 ## Voz e duração
 
-- **Mesma voz:** no HappyWan e no HappyWan Prime, `voice_refs` usa a fala de um vídeo pronto da conta nas próximas cenas. Não custa a mais. O `diretor` ensina.
-- **Cena longa:** esses dois modelos vão até 30 segundos. Os outros, até 15.
+- **Mesma voz:** no HappyWan e no HappyWan Prime, `voice_refs` usa a fala de um vídeo ou áudio pronto da conta nas próximas cenas. Não custa a mais. O `diretor` ensina.
+- **Cena longa:** esses dois modelos vão até 30 segundos. Os outros, no máximo 15, e alguns menos.
 
 ## Problemas comuns
 
@@ -43,7 +43,7 @@ Referência não vai junto com inicial e final.
 | O link não abre | ele vale 1 hora; consulte `get_generation` de novo |
 | O envio de imagem é bloqueado | abra a página de envio que `upload_image` devolve, ou use **Enviar imagem** em Minhas criações |
 | As skills não aparecem | saia do modo anônimo, onde elas não funcionam, e abra uma conversa normal |
-| A voz muda entre as cenas | enviar `voice_refs` com trechos da primeira cena |
+| A voz muda entre as cenas | enviar `voice_refs` com o trecho da primeira cena em que a pessoa fala |
 | O rosto muda | enviar a folha em toda cena e repetir a ficha |
 | Letras erradas na imagem | gerar sem texto e desenhar as palavras depois |
 | A fala corre ou é cortada | menos palavras ou cena mais longa |

@@ -29,7 +29,7 @@ python scripts/fazer_arte.py artes.json --pasta saida
 
 Veja o modelo em `assets/exemplo.json`. O programa avisa quando o texto não cabe: corte palavras, não diminua a letra.
 
-Fundo pode ser cor, foto da pessoa ou imagem gerada. Duas ou três imagens geradas bastam. Peça a área do texto vazia e sem letras.
+Fundo pode ser cor, foto da pessoa ou imagem gerada. Duas ou três imagens geradas bastam. Peça a área do texto vazia e sem letras. Os modelos não geram em 4:5: peça em 3:4, e o programa ajusta.
 
 ## Conferir
 
@@ -39,6 +39,6 @@ Abra todas as artes. Leia no tamanho de um celular. Veja se a primeira faz senti
 
 - Gere só pelo conector do Faísca Studios. Outro gerador, só se a pessoa pedir.
 - Veja preço e opções em `list_models`. Não use preço de memória.
-- Diga o preço e o saldo antes de gerar e espere o sim. A aprovação vale só para o que foi mostrado.
+- Diga o preço e o saldo, como o conector mostrar, antes de gerar e espere o sim. A aprovação vale só para o que foi mostrado.
 - Se algo falhar, conte o que houve. Nunca simule um resultado.
 - Fale simples, em português do Brasil, ou no idioma da pessoa.

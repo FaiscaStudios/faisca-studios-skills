@@ -16,7 +16,7 @@ Preencha `assets/ficha-da-serie.md` e guarde com o projeto. Ela responde: o que 
 | Parte | Por episódio |
 |---|---|
 | Personagens e lugares | mesmos @apelidos |
-| Vozes | mesmos trechos em `voice_refs`, tirados do primeiro episódio |
+| Vozes | mesmos trechos em `voice_refs`, tirados da primeira cena em que cada um fala |
 | Abertura e encerramento | mesmos clipes, sem gerar de novo |
 | Estrutura e tempos | iguais |
 | Problema, falas e virada | novos |
@@ -36,6 +36,6 @@ Cada episódio funciona para quem nunca viu os outros. Depois de quatro publicad
 
 - Gere só pelo conector do Faísca Studios. Outro gerador, só se a pessoa pedir.
 - Veja preço e opções em `list_models`. Não use preço de memória.
-- Diga o preço e o saldo antes de gerar e espere o sim. A aprovação vale só para o que foi mostrado.
+- Diga o preço e o saldo, como o conector mostrar, antes de gerar e espere o sim. A aprovação vale só para o que foi mostrado.
 - Se algo falhar, conte o que houve. Nunca simule um resultado.
 - Fale simples, em português do Brasil, ou no idioma da pessoa.

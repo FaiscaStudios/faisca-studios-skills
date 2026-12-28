@@ -12,7 +12,7 @@ import tempfile
 VOLUME = -16.0  # LUFS, o volume comum das redes
 # Letra e margem de baixo em partes de 288, a altura que o ffmpeg usa para .srt.
 LEGENDA = {"9:16": (9, 84), "4:5": (11, 40), "1:1": (12, 28), "16:9": (15, 22)}
-CORES = {"branca": "&H00FFFFFF", "amarela": "&H0000FFFF"}
+CORES = {"branca": "&H00FFFFFF", "amarela": "&H0000E6FF"}
 TAMANHOS = {"9:16": (1080, 1920), "1:1": (1080, 1080), "4:5": (1080, 1350), "16:9": (1920, 1080)}
 
 
@@ -66,7 +66,7 @@ def main():
     p.add_argument("--ajuste", choices=["cortar", "caber"], default="cortar")
     p.add_argument("--corte", action="append", default=[], metavar="N:INI:FIM")
     p.add_argument("--legenda", help="arquivo .srt")
-    p.add_argument("--cor-legenda", choices=CORES, default="branca")
+    p.add_argument("--cor-legenda", choices=CORES, default="amarela")
     p.add_argument("--sem-nivelar", action="store_true", help="não iguala o volume dos clipes")
     p.add_argument("--trilha", help="arquivo de música")
     p.add_argument("--volume-trilha", type=float, default=0.25)

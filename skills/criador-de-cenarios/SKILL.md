@@ -11,8 +11,8 @@ Um lugar que muda de cena para cena denuncia o vídeo. Defina uma vez e reaprove
 
 1. Escolha até **três coisas fixas** que identificam o lugar, e diga onde ficam: "janela à esquerda, fogão no centro, porta azul à direita".
 2. Defina hora do dia e de onde vem a luz.
-3. Gere **vazio, sem pessoas**, no mesmo formato do vídeo.
-4. Outro ângulo do mesmo lugar: mande a primeira imagem em `reference_images`.
+3. Gere **vazio, sem pessoas**. Para `reference_images`, 16:9 mostra mais do lugar e serve também em vídeo vertical. Se a imagem for virar `start_image`, use o mesmo formato do vídeo.
+4. Se a história mostra os dois lados do lugar, gere também o lado oposto, com a primeira imagem em `reference_images`. No pedido de vídeo, diga que as duas são o mesmo lugar.
 
 ## Objeto ou produto
 
@@ -28,6 +28,6 @@ Letras geradas costumam sair erradas. Deixe placas e rótulos sem texto e coloqu
 
 - Gere só pelo conector do Faísca Studios. Outro gerador, só se a pessoa pedir.
 - Veja preço e opções em `list_models`. Não use preço de memória.
-- Diga o preço e o saldo antes de gerar e espere o sim. A aprovação vale só para o que foi mostrado.
+- Diga o preço e o saldo, como o conector mostrar, antes de gerar e espere o sim. A aprovação vale só para o que foi mostrado.
 - Se algo falhar, conte o que houve. Nunca simule um resultado.
 - Fale simples, em português do Brasil, ou no idioma da pessoa.

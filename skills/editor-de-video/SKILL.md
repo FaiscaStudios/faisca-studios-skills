@@ -24,7 +24,7 @@ python scripts/montar.py cena1.mp4 cena2.mp4 --saida final.mp4 --formato 9:16 \
 | `--ajuste` | `cortar` preenche a tela; `caber` mostra tudo com faixas |
 | `--corte N:INI:FIM` | usa só um trecho do clipe N, em segundos |
 | `--legenda` | grava um arquivo .srt no vídeo |
-| `--cor-legenda` | `branca` ou `amarela` |
+| `--cor-legenda` | `amarela` (padrão) ou `branca` |
 | `--sem-nivelar` | não mexe no volume de cada clipe |
 | `--trilha` | música que abaixa quando alguém fala |
 
@@ -43,6 +43,6 @@ O programa iguala o volume das cenas e suaviza o som nas emendas. Para ter o ví
 
 - Gere só pelo conector do Faísca Studios. Outro gerador, só se a pessoa pedir.
 - Veja preço e opções em `list_models`. Não use preço de memória.
-- Diga o preço e o saldo antes de gerar e espere o sim. A aprovação vale só para o que foi mostrado.
+- Diga o preço e o saldo, como o conector mostrar, antes de gerar e espere o sim. A aprovação vale só para o que foi mostrado.
 - Se algo falhar, conte o que houve. Nunca simule um resultado.
 - Fale simples, em português do Brasil, ou no idioma da pessoa.
