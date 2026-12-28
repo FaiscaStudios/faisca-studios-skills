@@ -19,6 +19,8 @@ Uma equipe de vídeo dentro do seu assistente. Você conta a ideia, e os especia
 
 **Outros assistentes:** copie a pasta da skill que quiser e conecte o Faísca Studios em `https://faiscastudios.com.br/mcp`.
 
+Use uma conversa normal: no modo anônimo do Claude, as skills não aparecem.
+
 Entre com a sua conta quando o assistente pedir. Se você já tinha conectado o Faísca Studios antes, deixe só uma conexão ativa.
 
 ## Primeira mensagem
@@ -82,7 +84,9 @@ Entre com a sua conta quando o assistente pedir. Se você já tinha conectado o 
 
 > Crie uma história de 30 segundos sobre uma avó que espera uma ligação.
 
-> Junte estas três cenas na vertical, com legenda.
+> Junte estas três cenas na vertical, com legenda amarela.
+
+> A voz do avô mudou na cena 2. Refaz com a mesma voz da cena 1.
 
 > Faça um carrossel com cinco cuidados para quem vai alugar na praia.
 

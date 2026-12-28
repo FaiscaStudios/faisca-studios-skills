@@ -104,6 +104,18 @@ class Videos(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stderr)
         self.assertGreaterEqual(len(list(Path(self.p, "q").glob("*.jpg"))), 2)
 
+    def test_iguala_o_volume(self):
+        for nome, volume in (("baixo", 0.1), ("alto", 0.9)):
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "testsrc2=s=360x640:d=3:r=30", "-f", "lavfi", "-i", f"sine=440:d=3,volume={volume * 8}", "-shortest", nome + ".mp4"], cwd=self.p, check=True)
+        Path(self.p, "l.srt").write_text("1\n00:00:00,500 --> 00:00:02,500\nÉ pro senhor.\n", encoding="utf-8")
+        r = rodar("editor-de-video", "montar.py", "baixo.mp4", "alto.mp4", "--saida", "n.mp4", "--legenda", "l.srt", "--cor-legenda", "amarela", pasta=self.p)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        niveis = []
+        for inicio in (0.5, 3.5):
+            lido = subprocess.run(["ffmpeg", "-hide_banner", "-ss", str(inicio), "-t", "2", "-i", "n.mp4", "-af", "volumedetect", "-f", "null", "-"], cwd=self.p, capture_output=True, text=True).stderr
+            niveis.append(float(re.search(r"mean_volume: (-?[\d.]+)", lido)[1]))
+        self.assertLess(abs(niveis[0] - niveis[1]), 3)
+
     def test_nao_apaga_a_entrada(self):
         antes = Path(self.p, "a.mp4").read_bytes()
         self.assertNotEqual(rodar("editor-de-video", "montar.py", "a.mp4", "--saida", "a.mp4", pasta=self.p).returncode, 0)

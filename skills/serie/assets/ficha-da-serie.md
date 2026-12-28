@@ -7,7 +7,7 @@
 ## Sempre igual
 - Abertura (id do clipe):
 - Personagens (@apelidos e fichas):
-- Voz de cada personagem:
+- Voz de cada personagem (descrição, id do vídeo, início e fim do trecho):
 - Lugares (@apelidos):
 - Estrutura e tempos:
 - Encerramento (id do clipe e frase):

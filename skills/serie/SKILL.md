@@ -16,6 +16,7 @@ Preencha `assets/ficha-da-serie.md` e guarde com o projeto. Ela responde: o que 
 | Parte | Por episódio |
 |---|---|
 | Personagens e lugares | mesmos @apelidos |
+| Vozes | mesmos trechos em `voice_refs`, tirados do primeiro episódio |
 | Abertura e encerramento | mesmos clipes, sem gerar de novo |
 | Estrutura e tempos | iguais |
 | Problema, falas e virada | novos |

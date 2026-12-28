@@ -3,11 +3,16 @@
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
 import tempfile
 
+VOLUME = -16.0  # LUFS, o volume comum das redes
+# Letra e margem de baixo em partes de 288, a altura que o ffmpeg usa para .srt.
+LEGENDA = {"9:16": (9, 84), "4:5": (11, 40), "1:1": (12, 28), "16:9": (15, 22)}
+CORES = {"branca": "&H00FFFFFF", "amarela": "&H0000FFFF"}
 TAMANHOS = {"9:16": (1080, 1920), "1:1": (1080, 1080), "4:5": (1080, 1350), "16:9": (1920, 1080)}
 
 
@@ -28,6 +33,15 @@ def examinar(arquivo):
     dados = json.loads(rodar(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type:format=duration", "-of", "json", arquivo]))
     tipos = {faixa["codec_type"] for faixa in dados.get("streams", [])}
     return float(dados["format"].get("duration", 0)), "video" in tipos, "audio" in tipos
+
+
+def ganho(arquivo, inicio, fim):
+    """Quantos decibéis faltam para o volume padrão. Clipe quase mudo fica como está."""
+    feito = subprocess.run(["ffmpeg", "-hide_banner", "-i", arquivo, "-vn", "-af", f"atrim={inicio}:{fim},ebur128", "-f", "null", "-"], capture_output=True, text=True)
+    medido = re.search(r"I:\s*(-?[\d.]+) LUFS", feito.stderr[feito.stderr.rfind("Summary:"):])
+    if not medido or float(medido[1]) < -45:
+        return 0.0
+    return max(-12.0, min(12.0, VOLUME - float(medido[1])))
 
 
 def ler_cortes(textos, total):
@@ -52,6 +66,8 @@ def main():
     p.add_argument("--ajuste", choices=["cortar", "caber"], default="cortar")
     p.add_argument("--corte", action="append", default=[], metavar="N:INI:FIM")
     p.add_argument("--legenda", help="arquivo .srt")
+    p.add_argument("--cor-legenda", choices=CORES, default="branca")
+    p.add_argument("--sem-nivelar", action="store_true", help="não iguala o volume dos clipes")
     p.add_argument("--trilha", help="arquivo de música")
     p.add_argument("--volume-trilha", type=float, default=0.25)
     a = p.parse_args()
@@ -86,7 +102,10 @@ def main():
         comando += ["-i", os.path.abspath(clipe)]
         filtros.append(f"[{i}:v]trim={inicio}:{fim},setpts=PTS-STARTPTS,{quadro},setsar=1,fps=30,format=yuv420p[v{i}]")
         if tem_audio:
-            filtros.append(f"[{i}:a]atrim={inicio}:{fim},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{tempo}[a{i}]")
+            db = 0.0 if a.sem_nivelar else ganho(os.path.abspath(clipe), inicio, fim)
+            suave = min(0.06, tempo / 4)
+            filtros.append(f"[{i}:a]atrim={inicio}:{fim},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,"
+                           f"volume={db:.2f}dB,alimiter=limit=0.89:level=0,apad,atrim=0:{tempo},afade=t=in:d={suave},afade=t=out:st={tempo - suave}:d={suave}[a{i}]")
         else:
             filtros.append(f"anullsrc=r=48000:cl=stereo,atrim=0:{tempo}[a{i}]")
         pares += f"[v{i}][a{i}]"
@@ -97,7 +116,9 @@ def main():
         if a.legenda:
             # Nome simples dentro da pasta temporária: evita problema com espaços e acentos no caminho.
             shutil.copy(a.legenda, os.path.join(pasta, "legenda.srt"))
-            estilo = "Fontname=Arial,Fontsize=14,Bold=1,Outline=2,Shadow=0,Alignment=2,MarginV=48,MarginL=20,MarginR=20"
+            letra, base = LEGENDA[a.formato]
+            estilo = (f"Fontname=Arial,Fontsize={letra},Bold=1,PrimaryColour={CORES[a.cor_legenda]},OutlineColour=&H00000000,"
+                      f"Outline=0.7,Shadow=0,Alignment=2,MarginV={base},MarginL=40,MarginR=40")
             filtros.append(f"[vj]subtitles=legenda.srt:force_style='{estilo}'[vl]")
             video = "[vl]"
         if a.trilha:

@@ -9,7 +9,9 @@ O objetivo é a mesma pessoa em todas as cenas.
 
 ## 1. Retrato
 
-Descreva o que se vê: idade, corpo, rosto, cabelo, roupa e **uma marca fácil de reconhecer** (um lenço, um remendo, óculos tortos). Evite comparações como "orelhas de abano": o modelo pode desenhar ao pé da letra.
+Descreva o que se vê: idade, corpo, rosto, cabelo, roupa e **uma marca fácil de reconhecer** (um lenço, um remendo, óculos tortos). 
+
+Para exagerar um traço, compare **partes do próprio corpo**: "nariz que passa do lábio", "queixo mais largo que a testa". Só "nariz grande" costuma voltar normal. Não compare com objetos ou bichos, como "orelhas de abano": o modelo pode desenhar ao pé da letra.
 
 Peça corpo inteiro, uma pessoa só, fundo liso, mãos vazias. Gere com `generate_image`. Confira se é uma pessoa só, mãos com cinco dedos e expressão certa.
 
@@ -20,7 +22,7 @@ Com o retrato aprovado, gere a folha em 16:9, enviando o id do retrato em `refer
 - em cima, quatro corpos inteiros: frente, três quartos, perfil e costas;
 - embaixo, uma linha de rostos com expressões diferentes.
 
-Se uma vista se repetir ou faltar, gere de novo antes de seguir.
+Confira rosto por rosto: bigode, óculos, dente faltando e outros detalhes somem com facilidade. Se um detalhe sumir, ou uma vista se repetir ou faltar, gere de novo antes de seguir.
 
 ## 3. Guardar
 

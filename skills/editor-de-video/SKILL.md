@@ -24,7 +24,11 @@ python scripts/montar.py cena1.mp4 cena2.mp4 --saida final.mp4 --formato 9:16 \
 | `--ajuste` | `cortar` preenche a tela; `caber` mostra tudo com faixas |
 | `--corte N:INI:FIM` | usa só um trecho do clipe N, em segundos |
 | `--legenda` | grava um arquivo .srt no vídeo |
+| `--cor-legenda` | `branca` ou `amarela` |
+| `--sem-nivelar` | não mexe no volume de cada clipe |
 | `--trilha` | música que abaixa quando alguém fala |
+
+O programa iguala o volume das cenas e suaviza o som nas emendas. Para ter o vídeo com e sem legenda, rode duas vezes.
 
 4. Confira o resultado com o `revisor`.
 

@@ -10,7 +10,7 @@ Escreva para ser visto e ouvido, não lido.
 ## Medidas
 
 - Fala natural em português: cerca de **2 palavras por segundo**. Em uma cena de 10 segundos, até 18 palavras, para sobrar respiro.
-- Cada cena tem no máximo 15 segundos e uma ação principal.
+- Cada cena tem uma ação principal e, de preferência, de 8 a 15 segundos. No HappyWan ela pode ir a 30 quando a conversa não puder ser dividida.
 - Até 2 pessoas falando por cena. Mais que isso, divida.
 
 ## Estrutura

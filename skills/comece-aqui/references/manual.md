@@ -30,6 +30,11 @@ Geração que falha tem os créditos devolvidos.
 
 Referência não vai junto com inicial e final.
 
+## Voz e duração
+
+- **Mesma voz:** no HappyWan e no HappyWan Prime, `voice_refs` usa a fala de um vídeo pronto da conta nas próximas cenas. Não custa a mais. O `diretor` ensina.
+- **Cena longa:** esses dois modelos vão até 30 segundos. Os outros, até 15.
+
 ## Problemas comuns
 
 | O que acontece | O que fazer |
@@ -37,6 +42,8 @@ Referência não vai junto com inicial e final.
 | Uma ferramenta não aparece | reconectar e abrir uma conversa nova |
 | O link não abre | ele vale 1 hora; consulte `get_generation` de novo |
 | O envio de imagem é bloqueado | abra a página de envio que `upload_image` devolve, ou use **Enviar imagem** em Minhas criações |
+| As skills não aparecem | saia do modo anônimo, onde elas não funcionam, e abra uma conversa normal |
+| A voz muda entre as cenas | enviar `voice_refs` com trechos da primeira cena |
 | O rosto muda | enviar a folha em toda cena e repetir a ficha |
 | Letras erradas na imagem | gerar sem texto e desenhar as palavras depois |
 | A fala corre ou é cortada | menos palavras ou cena mais longa |
